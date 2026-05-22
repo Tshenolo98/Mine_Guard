@@ -1,0 +1,37 @@
+
+MINEGUARD AI SAFETY REPORT - PPE Compliance Report
+================================================================================
+Generated: 2026-05-18 14:14:50
+Period: Last 30 Days
+
+EXECUTIVE SUMMARY
+================================================================================
+Total Active Workers: 2
+Active Units: 5
+Today's Attendance: 0
+Open Safety Responses: 2
+
+WORKFORCE STATISTICS
+================================================================================
+Total Registered Workers: 2
+
+Workers by Shift:
+  - Straight shift: 1 workers
+  - Night: 1 workers
+
+SAFETY RESPONSES SUMMARY
+================================================================================
+Total Responses Recorded: 2
+Open Responses: 2
+Resolved Responses: 0
+
+HARDHAT COMPLIANCE RECOMMENDATIONS
+================================================================================
+1. Ensure all workers wear approved hardhats in designated areas
+2. Conduct daily PPE checks at entry points
+3. Replace damaged hardhats immediately
+4. Provide training on proper hardhat usage
+
+================================================================================
+This report was generated automatically by MineGuard AI Safety System.
+================================================================================

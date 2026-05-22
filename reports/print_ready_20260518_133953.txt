@@ -1,0 +1,36 @@
+
+================================================================================
+                    MINEGUARD AI - VIDEO ANALYSIS REPORT
+================================================================================
+
+FILE INFORMATION:
+--------------------------------------------------------------------------------
+File Name: recording_20260511_103740.mp4
+Duration: 39.55 seconds
+Total Frames: 791
+Frame Rate: 20 FPS
+
+FACE AND HARDHAT DETECTION SUMMARY:
+--------------------------------------------------------------------------------
+Total Faces Detected: 910
+Average Faces per Frame: 1.6
+Frames with Hardhat Detection: 754
+Frames without Hardhat: 138
+Hardhat Compliance Rate: 82.9%
+
+STATUS ASSESSMENT:
+--------------------------------------------------------------------------------
+⚠ GOOD: Hardhat compliance is acceptable but needs improvement
+  - Increase spot checks
+  - Remind workers about hardhat importance
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+1. Ensure all workers wear approved hardhats in designated areas
+2. Conduct daily PPE checks at entry points
+3. Provide refresher training on hardhat importance
+4. Report repeated violations to safety supervisor
+
+================================================================================
+                    END OF ANALYSIS REPORT
+================================================================================

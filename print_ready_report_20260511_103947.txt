@@ -1,0 +1,85 @@
+
+================================================================================
+                    MINEGUARD AI - PPE COMPLIANCE REPORT
+================================================================================
+
+Report Generated: 2026-05-11 10:38:01
+================================================================================
+
+SECTION 1: EXECUTIVE SUMMARY
+================================================================================
+
+Total Workers Detected: 3
+Fully Compliant Workers: 0
+Partially Compliant Workers: 2
+Non-Compliant Workers: 1
+Overall Compliance Rate: 0.0%
+
+================================================================================
+SECTION 2: PPE DETECTION CONFIDENCE SCORES
+================================================================================
+
+PPE Item                    Confidence Score    Status
+----------------------------------------------------------------------------------------------------------------
+Hardhat Protection          64.0%             [FAIL]
+Safety Vest                 50.0%             [FAIL]
+Protective Gloves           61.0%             [FAIL]
+Flame-Resistant Overall     69.3%             [PASS]
+Safety Gumboots             51.7%             [FAIL]
+
+================================================================================
+SECTION 3: VIDEO ANALYSIS METRICS
+================================================================================
+
+Duration Analyzed: 60.0 seconds
+Total Frames Processed: 1800
+Processing Frame Rate: 30 FPS
+Detection Confidence Threshold: 65%
+
+================================================================================
+SECTION 4: COMPLIANCE BREAKDOWN BY PPE CATEGORY
+================================================================================
+
+Missing Hardhat: 1 workers
+Missing Vest: 2 workers
+Missing Gloves: 1 workers
+Missing Overall: 1 workers
+Missing Gumboots: 2 workers
+
+================================================================================
+SECTION 5: RISK ASSESSMENT
+================================================================================
+
+RISK LEVEL: HIGH
+STATUS: CRITICAL COMPLIANCE
+
+Significant PPE compliance issues detected. URGENT ACTION REQUIRED:
+- Immediate safety stand-down
+- Full PPE audit
+- Retraining all personnel
+- Increased supervision
+
+
+================================================================================
+SECTION 6: RECOMMENDATIONS
+================================================================================
+
+1. [URGENT] Ensure all workers wear complete PPE before entering work area
+2. [URGENT] Inspect and replace damaged hardhats
+3. [URGENT] Verify high-visibility vests are in good condition
+4. [URGENT] Provide adequate gloves for all workers
+5. Check overall condition and fit
+6. [URGENT] Ensure proper footwear compliance
+
+================================================================================
+SECTION 7: SIGN OFF
+================================================================================
+
+Safety Officer: ________________________
+Date: 2026-05-11
+Mine Manager: ________________________
+Date: 2026-05-11
+
+================================================================================
+                    END OF REPORT
+================================================================================

@@ -1,0 +1,35 @@
+
+MINEGUARD AI SAFETY REPORT - Safety Response Report
+================================================================================
+Generated: 2026-05-14 12:45:47
+Period: Last 90 Days
+
+EXECUTIVE SUMMARY
+================================================================================
+Total Active Workers: 1
+Active Units: 5
+Today's Attendance: 0
+Open Safety Responses: 1
+
+WORKFORCE STATISTICS
+================================================================================
+Total Registered Workers: 1
+Workers by Shift:
+  - Straight shift: 1 workers
+
+SAFETY RESPONSES SUMMARY
+================================================================================
+Total Responses Recorded: 1
+Open Responses: 1
+Resolved Responses: 0
+
+RECOMMENDATIONS
+================================================================================
+1. Ensure all workers wear complete PPE before entering work areas
+2. Conduct regular safety training sessions
+3. Increase monitoring in high-risk zones
+4. Address open safety responses promptly
+
+================================================================================
+This report was generated automatically by MineGuard AI Safety System.
+================================================================================
